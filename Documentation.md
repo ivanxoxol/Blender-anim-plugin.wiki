@@ -20,7 +20,7 @@
 > working with csv-files<br><br>
 
 `import bpy` 
-> A special Blender library, which is created for the interaction of the Blender core. The Blender API contains all the interface elements and allows you to manipulate objects at the software level.
+> a special Blender library, which is created for the interaction of the Blender core. The Blender API contains all the interface elements and allows you to manipulate objects at the software level.
 ***
 **How coordinates are recorded**
 ```
