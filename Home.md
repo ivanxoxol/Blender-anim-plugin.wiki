@@ -1,6 +1,7 @@
 # Welcome to the Blender-anim-plugin wiki!
 > This project was inspired by programming at ITMO University.
 
+> [Documentation](https:  github.com ivanxoxol Blender anim plugin wiki Documentation)
 Have you ever wondered how a person's poses are read and transferred to programs? If you are a programmer (and you are a programmer, otherwise why are you sitting on a github), then perhaps you are really interested in this implementation.
 
 ## Key frames and rigging
