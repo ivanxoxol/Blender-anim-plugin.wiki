@@ -22,7 +22,7 @@
 `import bpy` 
 > a special Blender library, which is created for the interaction of the Blender core. The Blender API contains all the interface elements and allows you to manipulate objects at the software level.
 ***
-**How coordinates are recorded**
+### How coordinates are recorded
 ```
 num_coords = 33
 landmarks = ["fps"]
@@ -94,7 +94,7 @@ with mp_holistic.Holistic(min_detection_confidence=0.5,
 
 Save the file and give the work to the blender api📦 
 ***
-**Blender's work**
+### Blender's work
 ```
 class Move_obj(Operator)
     bl_idname = 'object.all_coord'
