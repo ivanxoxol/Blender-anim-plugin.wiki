@@ -17,7 +17,7 @@
 > used for directories<br>
 
 `import csv` 
-> working with csv-files<br><br>
+> working with csv-files<br>
 
 `import bpy` 
 > a special Blender library, which is created for the interaction of the Blender core. The Blender API contains all the interface elements and allows you to manipulate objects at the software level.
