@@ -25,6 +25,7 @@ After generating the csv file, the Blender API starts working:
    The frame change handler allows us to run the function every time a frame is changed.
 3. We add our operator class to the frame change handler list, after which the cubes start dancing. The cubes are moved until the lines in the csv file run out.
 4. It is very important that the cubes dance until their last frame. This is done so that at the last frame, the frame change handler cleans up and does not move the cubes with its algorithms.
+> upd: now everything works without a handler
 
    You may ask, does it make sense to play the animation only once? Look at the timeline! Now keyframes are installed on each cube and they can be adjusted and corrected as you like.
    * You can use our function not only once with one object. You can rename the cubes and put them in a separate collection, create new cubes in the main collection, and also run our algorithm. In this case, make sure that the names are «Cube.000», «Cube.001», ...,«Cube.032».
