@@ -24,7 +24,7 @@
 ***
 ### How coordinates are recorded
 
-We use `class ANIM_OT_VideoProcessing(Operator)`:
+We use `class ANIM_OT_ChooseVideoFile(Operator, ImportHelper)`:
 ```
         num_coords = 33
         landmarks = ["fps"]
